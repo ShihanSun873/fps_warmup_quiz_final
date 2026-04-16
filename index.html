@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FPS Warm-up Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="start-screen" class="screen active">
+      <h1>FPS Warm-up Quiz</h1>
+      <p>
+        Find a warm-up routine that fits your time, condition, and play style before queueing.
+      </p>
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-screen" class="screen">
+      <h2 id="question-text"></h2>
+      <div id="answer-buttons" class="answer-buttons"></div>
+      <p id="progress-text"></p>
+    </div>
+
+    <div id="result-screen" class="screen">
+      <h2 id="result-title"></h2>
+      <p id="result-description"></p>
+
+      <div class="result-box">
+        <h3>Recommended Plan</h3>
+        <ul id="result-plan"></ul>
+      </div>
+
+      <div class="result-box">
+        <h3>Focus</h3>
+        <ul id="result-focus"></ul>
+      </div>
+
+      <button id="restart-btn">Restart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

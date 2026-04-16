@@ -8,20 +8,23 @@
 </head>
 <body>
   <div class="container">
+
+    <!-- START SCREEN -->
     <div id="start-screen" class="screen active">
-      <h1>FPS Warm-up Quiz</h1>
-      <p>
-        Find a warm-up routine that fits your time, condition, and play style before queueing.
-      </p>
-      <button id="start-btn">Start Quiz</button>
+      <h1>✦ FPS Warm-up Quiz ✦</h1>
+      <p class="subtitle">A ritual before the match</p>
+
+      <button id="start-btn">Begin</button>
     </div>
 
+    <!-- QUIZ SCREEN -->
     <div id="quiz-screen" class="screen">
       <h2 id="question-text"></h2>
       <div id="answer-buttons" class="answer-buttons"></div>
       <p id="progress-text"></p>
     </div>
 
+    <!-- RESULT SCREEN -->
     <div id="result-screen" class="screen">
       <h2 id="result-title"></h2>
       <p id="result-description"></p>
@@ -38,6 +41,7 @@
 
       <button id="restart-btn">Restart</button>
     </div>
+
   </div>
 
   <script src="script.js"></script>
